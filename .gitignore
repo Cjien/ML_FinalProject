@@ -1,0 +1,12 @@
+# course data: must not be shared with people who are not enrolled
+data_base/
+data_final/
+*.zip
+sample_submission*.csv
+
+__pycache__/
+*.pyc
+out/
+*Zone.Identifier
+.env
+.venv/
